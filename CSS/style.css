@@ -1,0 +1,171 @@
+:root {
+    --primary-color: #0d6efd;
+    --dark-color: #1a1e21;
+}
+
+body {
+    font-family: 'poppins' , sans-serf;
+    background-color: var(--dark-color);
+    color: white;
+}
+
+.hero-section {
+    background-color: var(--dark-color);
+}
+
+.text-gradient {
+    background: linear-gradient(90deg ,#0d6efd, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.profile-img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border: 5px solid #0d6efd;
+    box-shadow: 0 0 30px rgba(13, 110, 253, 0.3);
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-section {
+    background-color: #22272b;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #c5c5c5;
+}
+
+.skills-section {
+    background-color: var(--dark-color);
+}
+
+.skill-card {
+    background-color: #22272b;
+    color: white;
+    border: 1px solid #343a40;
+    border-radius: 15px;
+    transition: transform 0.3s ease ,
+                box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(13, 110, 235, 0.2);
+}
+
+.skill-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #adb5bd;
+    font-size: 0.9rem;
+}
+
+.projects-section {
+    background-color: #22272b;
+}
+
+.project-card {
+    background-color: #1a1e21;
+    color: white;
+    border: 1px solid #343a40;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(12, 110, 253, 0.2)
+}
+
+.project-card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-card .card-text {
+    color: #adb5bd;
+    line-height: 1.7;
+}
+
+.project-card .btn{
+    border-radius: 8px;
+}
+
+.contact-section {
+    background-color: var(--dark-color);
+}
+
+.contact-card {
+    background-color: #22272b;
+    border: 1px solid #343a40;
+    border-radius: 15px;
+}
+
+.contact-card .form-label {
+    color: white;
+    font-weight: 500;
+}
+
+.contact-card .form-control {
+    background-color: #1a1e21;
+    color: white;
+    border: 1px solid #495057;
+    padding: 12px;
+}
+
+.contact-card .form-control::placeholder {
+    color: #0d6efd;
+
+}
+
+.contact-card .form-control:focus {
+    background-color: #1a1e21;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+.footer {
+    background-color: #111518;
+    border-top: 1px solid #343a40;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-5px);
+}
+
+.navbar .nav-link.active {
+    color: #0d6efd;
+    font-weight: 600;
+}
